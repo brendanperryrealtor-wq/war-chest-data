@@ -1,60 +1,42 @@
 {
-  "run_utc": "2026-12-22T09:21:26.999639+00:00",
-  "sources": {
-    "SPY": {
-      "source": "yahoo_adjusted",
-      "rows": 6031,
-      "first": "2003-01-02",
-      "last": "2026-12-21"
-    },
-    "QQQ": {
-      "source": "yahoo_adjusted",
-      "rows": 6031,
-      "first": "2003-01-02",
-      "last": "2026-12-21"
-    },
-    "IWM": {
-      "source": "yahoo_adjusted",
-      "rows": 6031,
-      "first": "2003-01-02",
-      "last": "2026-12-21"
-    },
-    "EFA": {
-      "source": "yahoo_adjusted",
-      "rows": 6031,
-      "first": "2003-01-02",
-      "last": "2026-12-21"
-    },
-    "EEM": {
-      "source": "yahoo_adjusted",
-      "rows": 5961,
-      "first": "2003-04-14",
-      "last": "2026-12-21"
-    },
-    "TLT": {
-      "source": "yahoo_adjusted",
-      "rows": 6031,
-      "first": "2003-01-02",
-      "last": "2026-12-21"
-    },
-    "IEF": {
-      "source": "yahoo_adjusted",
-      "rows": 6031,
-      "first": "2003-01-02",
-      "last": "2026-12-21"
-    },
-    "GLD": {
-      "source": "yahoo_adjusted",
-      "rows": 5557,
-      "first": "2004-11-18",
-      "last": "2026-12-21"
-    },
-    "BIL": {
-      "source": "yahoo_adjusted",
-      "rows": 4923,
-      "first": "2007-05-30",
-      "last": "2026-12-21"
-    }
-  },
-  "errors": {}
+  "run_utc": "2026-12-23T08:58:11.038155+00:00",
+  "sources": {},
+  "errors": {
+    "SPY": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ],
+    "QQQ": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ],
+    "IWM": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ],
+    "EFA": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ],
+    "EEM": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ],
+    "TLT": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ],
+    "IEF": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ],
+    "GLD": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ],
+    "BIL": [
+      "from_yahoo: AssertionError: non-positive prices",
+      "from_stooq: RuntimeError: stooq returned no usable csv"
+    ]
+  }
 }

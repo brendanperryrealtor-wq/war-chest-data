@@ -1,59 +1,59 @@
 {
-  "run_utc": "2026-12-24T09:08:04.358672+00:00",
+  "run_utc": "2026-12-25T09:20:03.462307+00:00",
   "sources": {
     "SPY": {
       "source": "yahoo_adjusted",
-      "rows": 6033,
+      "rows": 6034,
       "first": "2003-01-02",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     "QQQ": {
       "source": "yahoo_adjusted",
-      "rows": 6033,
+      "rows": 6034,
       "first": "2003-01-02",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     "IWM": {
       "source": "yahoo_adjusted",
-      "rows": 6033,
+      "rows": 6034,
       "first": "2003-01-02",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     "EFA": {
       "source": "yahoo_adjusted",
-      "rows": 6033,
+      "rows": 6034,
       "first": "2003-01-02",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     "EEM": {
       "source": "yahoo_adjusted",
-      "rows": 5963,
+      "rows": 5964,
       "first": "2003-04-14",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     "TLT": {
       "source": "yahoo_adjusted",
-      "rows": 6033,
+      "rows": 6034,
       "first": "2003-01-02",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     "IEF": {
       "source": "yahoo_adjusted",
-      "rows": 6033,
+      "rows": 6034,
       "first": "2003-01-02",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     "GLD": {
       "source": "yahoo_adjusted",
-      "rows": 5559,
+      "rows": 5560,
       "first": "2004-11-18",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     "BIL": {
       "source": "yahoo_adjusted",
-      "rows": 4925,
+      "rows": 4926,
       "first": "2007-05-30",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     }
   },
   "errors": {}
